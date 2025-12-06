@@ -1,0 +1,12 @@
+[
+  {
+    "id": 2,
+    "label": "Prepare CloudFunc NodeJS task manager assignment",
+    "status": "pending"
+  },
+  {
+    "id": 3,
+    "label": "System Design Revision",
+    "status": "done"
+  }
+]
